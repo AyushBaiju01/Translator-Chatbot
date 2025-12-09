@@ -1,0 +1,5 @@
+streamlit
+gtts
+SpeechRecognition
+python-dotenv
+google-generativeai
